@@ -58,7 +58,7 @@ project_root/
 ### 3. Preprocess Data
 - The preprocessing pipeline is handled automatically by functions in `data/preprocessing.py`.  
 - These functions load CSVs, convert SMILES strings into molecular graph representations, and generate train/validation/test splits.
-
+- To run the project with the independent dataset, first extract the dataset and place the unzipped folder inside the input directory.
 ---
 
 ### 4. Run Training
@@ -66,3 +66,4 @@ Open a terminal in the project root and execute:
 
 ```bash
 !python main.py --num_epoch 200 --train --train_id 03
+
